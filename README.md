@@ -1,8 +1,8 @@
-# Does the detector see the plant, or the soil?
+# Background Shortcut Learning in Crop and Weed Detection
 
 *Diagnosing background shortcut learning in crop/weed detection (ENSE 812 course project).*  `[NEW 2026-10-18]`
 
-> **Finding:** *(to be written once `results/summary/tables.md` exists; lead with the D2 false-positive
+> **Finding:** *( Changing only the soil cost the baseline 9% of its mAP@0.5 (0.714 → 0.648). Background randomization removed that drop (0.749 on both the original and the unfamiliar soil). A real new field still failed for every model (about 0.08–0.10), but fine-tuning on 2 labelled images recovered it to about 0.50.`results/summary/tables.md` exists; lead with the D2 false-positive
 > rate and the C1-vs-C3 leakage and label-efficiency numbers)*
 
 A YOLOv8n crop/weed detector is trained on one carrot field (CWFID) and tested on images in which only the
